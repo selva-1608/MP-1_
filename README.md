@@ -13,9 +13,8 @@
 
 
 #output
+<img width="1920" height="1080" alt="Model test 1 EDM" src="https://github.com/user-attachments/assets/5c4fe0fc-0410-403c-a3f2-07c9ac1564bd" />
 
-
-<img width="1022" height="730" alt="Screenshot 2026-11-29 124100" src="https://github.com/user-attachments/assets/2882fe30-dadb-4c30-9171-701103e146d1" />
 
 
 
